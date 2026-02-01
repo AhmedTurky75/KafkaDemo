@@ -1,0 +1,36 @@
+<Solution>
+  <Folder Name="/src/" />
+  <Folder Name="/src/Common/" />
+  <Folder Name="/src/Common/KafkaDemo.Common/">
+    <Project Path="src/Common/KafkaDemo.Common/KafkaDemo.Common/KafkaDemo.Common.csproj" />
+  </Folder>
+  <Folder Name="/src/Consumers/" />
+  <Folder Name="/src/Consumers/DLQConsumer/">
+    <Project Path="src/Consumers/DLQConsumer/DLQConsumer/DLQConsumer.csproj" />
+  </Folder>
+  <Folder Name="/src/Consumers/DLQMonitor/">
+    <Project Path="src/Consumers/DLQMonitor/DLQMonitor/DLQMonitor.csproj" />
+  </Folder>
+  <Folder Name="/src/Consumers/MetricsConsumer/">
+    <Project Path="src/Consumers/MetricsConsumer/MetricsConsumer/MetricsConsumer.csproj" />
+  </Folder>
+  <Folder Name="/src/Consumers/OrderConsumer/">
+    <Project Path="src/Consumers/OrderConsumer/OrderConsumer/OrderConsumer.csproj" />
+  </Folder>
+  <Folder Name="/src/Consumers/PartitionedConsumer/">
+    <Project Path="src/Consumers/PartitionedConsumer/PartitionedConsumer/PartitionedConsumer.csproj" />
+  </Folder>
+  <Folder Name="/src/Consumers/PaymentConsumer/">
+    <Project Path="src/Consumers/PaymentConsumer/PaymentConsumer/PaymentConsumer.csproj" />
+  </Folder>
+  <Folder Name="/src/Consumers/SchemaConsumer/">
+    <Project Path="src/Consumers/SchemaConsumer/SchemaConsumer/SchemaConsumer.csproj" />
+  </Folder>
+  <Folder Name="/src/Consumers/TransactionalConsumer/">
+    <Project Path="src/Consumers/TransactionalConsumer/TransactionalConsumer/TransactionalConsumer.csproj" />
+  </Folder>
+  <Folder Name="/src/Producer/" />
+  <Folder Name="/src/Producer/KafkaProducer/">
+    <Project Path="src/Producer/KafkaProducer/KafkaProducer/KafkaProducer.csproj" />
+  </Folder>
+</Solution>
